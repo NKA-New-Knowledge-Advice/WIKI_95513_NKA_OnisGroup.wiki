@@ -2,7 +2,7 @@
 > **AVISO DE PRIVACIDADE:** Este repositório de documentação é **PÚBLICO**.
 > Caso pretenda alteração do nível de acesso, por favor reporta à **NKA**.
 
-# 🏢 Manual de Extensibilidade - Grupo Onis
+# Manual de Extensibilidade 
 
 Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui encontrará o detalhe funcional de cada componente desenvolvido.
 
