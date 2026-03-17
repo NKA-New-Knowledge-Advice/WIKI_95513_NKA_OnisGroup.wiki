@@ -8,33 +8,33 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 
 ---
 
-## 📦 [95513_NKA_PemelIE_ValidacoesGerais]
+## ⚙️ [95513_NKA_PemelIE_ValidacoesGerais]
 
-### 💰 Editor de Vendas (`UiEditorVendas`)
+### Editor de Vendas (`UiEditorVendas`)
 * [[Antes de Gravar|UiEditorVendas___AntesDeGravar]]
 * [[Validação de Linha|UiEditorVendas___ValidaLinha]]
 * [[Artigo Identificado|UiEditorVendas___ArtigoIdentificado]]
 
-### 📦 Ficha de Artigos (`UiFichaArtigos`)
+### Ficha de Artigos (`UiFichaArtigos`)
 * [[Antes de Criar|UiFichaArtigos___AntesDeCriar]]
 * [[Antes de Gravar|UiFichaArtigos___AntesDeGravar]]
 * [[Tecla Pressionada (F3)|UiFichaArtigos___TeclaPressionada]]
 
-### 📂 Documentos Internos (`UiEditorInternos`)
+### Documentos Internos (`UiEditorInternos`)
 * [[Antes de Gravar|UiEditorInternos___AntesDeGravar]]
 * [[Validação de Linha|UiEditorInternos___ValidaLinha]]
 
-### 🛒 Editor de Compras (`UiEditorCompras`)
+### Editor de Compras (`UiEditorCompras`)
 * [[Antes de Gravar|UiEditorCompras___AntesDeGravar]]
 * [[Depois de Gravar|UiEditorCompras___DepoisDeGravar]]
 * [[Validação de Linha|UiEditorCompras___ValidaLinha]]
 
-### 🔄 Cópia de Linhas (`UiEditorCopiaLinhas`)
+### Cópia de Linhas (`UiEditorCopiaLinhas`)
 * [[Documento Copiado|UiEditorCopiaLinhas___DocumentoCopiado]]
 
 ---
 
-## 🏗️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
+## ⚙️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
 * *(Conteúdo a detalhar conforme as necessidades da unidade Inox)*
 
 ---
