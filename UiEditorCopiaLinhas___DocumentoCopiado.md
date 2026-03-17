@@ -1,51 +1,23 @@
- public override void DocumentoCopiado(string ModuloDestino, dynamic ObjectoDestino, ExtensibilityEventArgs e)
- {
+# UiEditorCopiaLinhas — Documento Copiado
 
-     try
-     {
-         double PrecoLiquido = 0;
-         double Quantidade = 0;
-         string strSQL;
-         StdBE100.StdBELista objLista = new StdBE100.StdBELista();
-         string IDLinhaDocOrigem;
-         VndBE100.VndBEDocumentoVenda objVendaDestino;
-         CmpBE100.CmpBEDocumentoCompra objCompraDestino;
-         IntBE100.IntBEDocumentoInterno objStocksDestino;
+**Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiEditorCopiaLinhas.cs
 
-         double puorig = 0;
+### Objetivo
+Garantir a integridade dos valores financeiros ao copiar linhas de documentos de Compra para documentos de Stocks (Internos), recalculando o Preço Unitário real com base nos valores originais.
 
-         if (ModuloDestino == "N")
-         {
-             objStocksDestino = ObjectoDestino;
+### Funcionalidades e Regras
+1. **Identificação do Destino:** A lógica é ativada sempre que o destino da cópia é o módulo de Stocks (ModuloDestino == "N").
+2. **Rastreabilidade da Origem:**
+   - O sistema percorre as linhas do documento de destino.
+   - Para cada linha (exceto tipo 60), identifica o ID da linha de origem (`IdLinhaOrigemCopia`).
+3. **Recálculo do Preço Unitário:**
+   - Realiza uma consulta direta à tabela `LinhasCompras` para obter o `PrecoLiquido` e a `Quantidade` originais.
+   - Calcula o Preço Unitário real através da fórmula: `PrecoLiquido / Quantidade`.
+   - Atribui o resultado ao campo `PrecUnit` da linha de stock de destino.
 
-             for (int i = 1; i <= ObjectoDestino.Linhas.NumItens; i++)
-             {
-                 if (objStocksDestino.Linhas.GetEdita(i).TipoLinha != "60")
-                 {
-                     IDLinhaDocOrigem = objStocksDestino.Linhas.GetEdita(i).IdLinhaOrigemCopia;
-                     string strModuloOrigem = _95513_NKA_PemelIE_ValidacoesGerais.Cls.ClsNkaUtils.RetornaModuloDocOrig(BSO, IDLinhaDocOrigem);
+### Detalhes Técnicos
+* **Tratamento de Valores:** Utiliza a função `Math.Abs` para garantir que valores negativos (como notas de crédito ou devoluções) não corrompam o cálculo do preço unitário.
+* **Segurança:** Inclui um tratamento de erros (`try-catch`) que interrompe o processo e informa o utilizador caso ocorra alguma falha na leitura dos dados de origem.
 
-                     string TIPODOC = objStocksDestino.Tipodoc;
-                     IDLinhaDocOrigem = objStocksDestino.Linhas.GetEdita(i).IdLinhaOrigemCopia;
-
-                     strSQL = "Select precoliquido,quantidade from Linhascompras where id = '" + IDLinhaDocOrigem + "'";
-                     StdBE100.StdBELista lista = new StdBE100.StdBELista();
-                     lista = this.BSO.Consulta(strSQL);
-                     if (!lista.Vazia())
-                     {
-                         PrecoLiquido = PSO.Utils.FDbl(Math.Abs(lista.Valor("precoliquido")));
-                         Quantidade = PSO.Utils.FDbl(Math.Abs(lista.Valor("quantidade")));
-                     }
-
-                     objStocksDestino.Linhas.GetEdita(i).PrecUnit = PrecoLiquido / Quantidade;
-                 }
-             }
-         }
-
-     }
-     catch (Exception ex)
-     {
-         throw new Exception("Ocorreu um erro no tratamento da copia de linhas!. \n" + ex.Message);
-     }
-
- }
+---
+[[Voltar ao Índice|Home]]
