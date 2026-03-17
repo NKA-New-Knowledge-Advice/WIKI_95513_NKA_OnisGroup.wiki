@@ -1,34 +1,42 @@
 > [!WARNING]
 > **AVISO DE PRIVACIDADE:** Este repositório de documentação é **PÚBLICO**.
-> Caso pretenda  alteração do nível de acesso, por favor reporta à **NKA**.
+> Caso pretenda alteração do nível de acesso, por favor reporta à **NKA**.
 
-
-🏢 Manual de Extensibilidade - Grupo Onis
+# 🏢 Manual de Extensibilidade - Grupo Onis
 
 Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui encontrará o detalhe funcional de cada componente desenvolvido.
 
-## 📌 Atalhos Rápidos
-* [95513_NKA_PemelIE_ValidacoesGerais]
+---
 
-•UiEditorVendas.AntesDeGravar
-•UiEditorVendas.ValidaLinha
-•UiEditorVendas.ArtigoIdentificado 
+## 📦 [95513_NKA_PemelIE_ValidacoesGerais]
 
-•UiFichaArtigos.AntesDeCriar 
-•UiFichaArtigos.AntesDeGravar 
-•UiFichaArtigos.TeclaPressionada 
+### 💰 Editor de Vendas (`UiEditorVendas`)
+* [[Antes de Gravar|UiEditorVendas___AntesDeGravar]]
+* [[Validação de Linha|UiEditorVendas___ValidaLinha]]
+* [[Artigo Identificado|UiEditorVendas___ArtigoIdentificado]]
 
-•UiEditorInternos.AntesDeGravar 
-•UiEditorInternos.ValidaLinha 
+### 📦 Ficha de Artigos (`UiFichaArtigos`)
+* [[Antes de Criar|UiFichaArtigos___AntesDeCriar]]
+* [[Antes de Gravar|UiFichaArtigos___AntesDeGravar]]
+* [[Tecla Pressionada (F3)|UiFichaArtigos___TeclaPressionada]]
 
-•UiEditorCompras.AntesDeGravar 
-•UiEditorCompras.DepoisDeGravar 
-•UiEditorCompras.ValidaLinha 
+### 📂 Documentos Internos (`UiEditorInternos`)
+* [[Antes de Gravar|UiEditorInternos___AntesDeGravar]]
+* [[Validação de Linha|UiEditorInternos___ValidaLinha]]
 
-•UiEditorCopiaLinhas.DocumentoCopiado 
+### 🛒 Editor de Compras (`UiEditorCompras`)
+* [[Antes de Gravar|UiEditorCompras___AntesDeGravar]]
+* [[Depois de Gravar|UiEditorCompras___DepoisDeGravar]]
+* [[Validação de Linha|UiEditorCompras___ValidaLinha]]
 
-* [95513_NKA_Pemel_Inox_ValidacoesGerais]
+### 🔄 Cópia de Linhas (`UiEditorCopiaLinhas`)
+* [[Documento Copiado|UiEditorCopiaLinhas___DocumentoCopiado]]
+
+---
+
+## 🏗️ [95513_NKA_Pemel_Inox_ValidacoesGerais]
+* *(Conteúdo a detalhar conforme as necessidades da unidade Inox)*
 
 ---
 > [!TIP]
-> Use o menu lateral para navegar rapidamente entre os diferentes módulos do ERP.
+> Utilize os links acima ou o menu lateral para consultar as regras de negócio aplicadas em cada evento do ERP.
