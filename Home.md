@@ -5,7 +5,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 ## 📌 Atalhos Rápidos
 * [[95513_NKA_PemelIE_ValidacoesGerais]]
 * [[95513_NKA_Pemel_Inox_ValidacoesGerais]]
-* [[🏗️ Pemel Geral|95513_NKA_Pemel_ValidacoesGerais]]
 
 ---
 > [!TIP]
