@@ -1,4 +1,4 @@
-# 🏢 Portal de Extensibilidade - Grupo Onis
+🏢 Manual de Extensibilidade - Grupo Onis
 
 Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui encontrará o detalhe funcional de cada componente desenvolvido.
 
