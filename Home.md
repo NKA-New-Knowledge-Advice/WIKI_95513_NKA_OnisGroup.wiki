@@ -8,6 +8,6 @@ Bem-vindo ao guia técnico das customizações implementadas no ERP Cegid. Aqui 
 
 ---
 > [!TIP]
-Esta informação é publica, para alterar este cenário contactar NKA.
+> Esta informação é publica, para alterar este cenário contactar NKA.
 > Use o menu lateral para navegar rapidamente entre os diferentes módulos do ERP.
 
