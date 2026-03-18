@@ -1,5 +1,3 @@
-# UiFichaArtigos — Tecla Pressionada (F3)
-
 **Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiFichaArtigos.cs
 
 ### Objetivo
