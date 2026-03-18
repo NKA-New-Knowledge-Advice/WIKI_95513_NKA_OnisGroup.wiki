@@ -1,5 +1,3 @@
-# UiEditorInternos — Validação de Linha
-
 **Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiEditorInternos.cs
 
 ### Objetivo
