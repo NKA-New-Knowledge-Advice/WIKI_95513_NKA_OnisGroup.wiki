@@ -1,5 +1,3 @@
-# UiEditorCopiaLinhas — Documento Copiado
-
 **Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiEditorCopiaLinhas.cs
 
 ### Objetivo
