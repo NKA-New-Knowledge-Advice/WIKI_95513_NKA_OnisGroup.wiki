@@ -1,5 +1,3 @@
-# UiEditorVendas — Antes de Gravar
-
 **Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiEditorVendas.cs
 
 ### Objetivo
