@@ -1,5 +1,3 @@
-# UiEditorCompras — Depois de Gravar
-
 **Localização:** 95513_NKA_PemelIE_ValidacoesGerais / Ui / UiEditorCompras.cs
 
 ### Objetivo
